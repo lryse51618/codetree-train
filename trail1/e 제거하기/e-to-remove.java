@@ -1,0 +1,26 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        
+        // 입력 파이프라인
+        Scanner sc = new Scanner(System.in);
+
+        String s = sc.next();
+        
+
+
+        for(int i = 0; i < 100; i++){
+
+            if(s.charAt(i) == 'e'){
+                s = s.substring(0,i) + s.substring(i+1);
+
+                System.out.print(s);
+                break;
+            }
+
+
+        }
+
+    }
+}
