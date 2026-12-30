@@ -10,17 +10,19 @@ public class Main {
         
 
 
-        for(int i = 0; i < 100; i++){
+        for(int i = 0; i < s.length(); i++){
 
             if(s.charAt(i) == 'e'){
                 s = s.substring(0,i) + s.substring(i+1);
 
-                System.out.print(s);
+            
                 break;
             }
 
 
         }
+
+        System.out.print(s);
 
     }
 }
